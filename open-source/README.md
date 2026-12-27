@@ -9,3 +9,5 @@ planner-fonts/: cut-down copies of Young Serif and Albert Sans, both under the S
 kids-fonts/: Fredoka Bold and Andika Regular (Latin letters, from the @fontsource packages) and Sniglet ExtraBold (from google/fonts), all under the SIL Open Font License (see the OFL files).
 
 card-fonts/: Abril Fatface, Bowlby One, Caveat, DM Serif Display, Jost, Limelight, Monoton, Pinyon Script and Shrikhand (Latin letters, from the @fontsource packages), all under the SIL Open Font License (see the OFL files).
+
+treasure-hunt/: cut-down and renamed copies of Grandstander and Andika (see the two license files), both under the SIL Open Font License.
